@@ -1,8 +1,8 @@
 Welcome to the methylhead!
 
-# Methylhead: DNAm Panel/WGBS Analysis Pipeline
+# methylhead: DNAm Panel/WGBS Analysis Pipeline
 
-This Wiki provides detailed documentation for the Methylhead Nextflow pipeline for DNA methylation panel and WGBS data.
+This Wiki provides detailed documentation for the methylhead Nextflow pipeline for DNA methylation panel and WGBS data.
 
 - [Pipeline Overview](./Pipeline-Overview)
 - [Container Environments](./Container-Environments)
