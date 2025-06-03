@@ -10,7 +10,7 @@ A minimal test dataset is included for pipeline prototyping:
 
 - **test-data/**: Mini FASTQ files
 - **test-reference/**: Mini hg19 reference
-- **test.bed**: Target BED
+- **test-target.bed**: Target BED
 - **test-panel.csv**: CpG annotation
 - **test-phenotype.csv**: Phenotype example
 - **test-models.csv**: Model matrix
