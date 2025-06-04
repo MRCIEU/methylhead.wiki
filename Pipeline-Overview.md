@@ -5,7 +5,7 @@ The Methylhead workflow processes raw WGBS or panel-based FASTQ files to deliver
 ## Workflow Steps
 
 1. **Raw Data Input**
-   - Paired-end/single-end FASTQ
+   - Paired-end
 2. **Trim Galore**: Adapter and quality trimming
 3. **BWA-meth Alignment**: Bisulfite-aware mapping
 4. **Sambamba Sort**: Sorting BAMs
