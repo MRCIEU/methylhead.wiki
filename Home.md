@@ -11,4 +11,4 @@ This Wiki provides detailed documentation for the methylhead Nextflow pipeline f
 - [FAQ & Troubleshooting](./FAQ-&-Troubleshooting)
 - [References & Links](./References-&-Links)
 
-> For installation and quickstart, see [README.md](../blob/main/README.md) in the main repository.
+> For installation and quickstart, see [README.md](../blob/main/readme.md) in the main repository.
