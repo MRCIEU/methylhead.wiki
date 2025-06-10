@@ -17,4 +17,4 @@
 - Variables must match phenotype columns.
 - n_samples >= (n_params + 1) (see EWAS notes).
 
-Detailed examples are in [README](../blob/main/README.md).
+Detailed examples are in [README](../blob/main/readme.md).
