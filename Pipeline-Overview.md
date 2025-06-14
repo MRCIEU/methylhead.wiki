@@ -19,4 +19,4 @@ The Methylhead workflow processes raw WGBS or panel-based FASTQ files to deliver
 12. **MultiQC & Quarto Report**
 13. **Association Testing**
 
-For a detailed breakdown, see below or the [README](../blob/main/README.md).
+For a detailed breakdown, see below or the [README](../blob/main/readme.md).
